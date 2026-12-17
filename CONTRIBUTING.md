@@ -71,6 +71,7 @@ Only when the recipe has photos:
   (`openGallery` / `closeGallery` / `showSlide` / `changeSlide`).
 - The print rule **must** hide it:
   `@media print { .gallery-modal, .gallery-btn { display: none !important; } }`
+- The back link (§5) is a screen-only control too: hide it in print.
 - `<img>` tags appear **only** inside the gallery block — never in the page flow.
 - Every photo in `photos/` must be referenced; every reference must resolve.
 - **Strip all EXIF/GPS metadata** from photos before committing (public repo!):
@@ -79,6 +80,13 @@ Only when the recipe has photos:
 Text-only recipes (no photos): no button, no gallery block.
 
 ## 5. Index (navigation)
+
+Every recipe page has a back link to the index, right after the gallery
+button (or right after `<main class="page">` when there are no photos):
+`<a class="back-link" href="../../index.html">← Все рецепты</a>`.
+The matching `.back-link` rule lives in the page `<style>`. The print rule
+hides it (`@media print { .back-link { display: none !important; } }`), and
+the quality gate fails a recipe without it.
 
 `index.html` links are generated between the markers
 `<!-- RECIPE_LINKS_START -->` / `<!-- RECIPE_LINKS_END -->`. When adding a
