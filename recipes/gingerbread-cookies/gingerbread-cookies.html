@@ -39,12 +39,15 @@ h1{font:700 39px/0.95 "Cormorant Garamond",Georgia,serif;color:var(--green);marg
 .finish-card.green .finish-title{color:var(--green)}
 .finish-text{font-size:11px;line-height:1.45}
 .footer{position:relative;z-index:1;margin-top:12px;padding-top:9px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;color:#817b72;font-size:9.5px}
-@media print{body{background:#fff}.page{margin:0;box-shadow:none}}
+.back-link{display:inline-flex;align-items:center;gap:5px;margin:0 0 10px;font-size:12px;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:#fff}
+.back-link:hover{color:var(--green);border-color:var(--green)}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none}.back-link{display:none !important}}
 @media(max-width:800px){body{background:var(--paper)}.page{width:100%;min-height:auto;padding:25px}.layout{grid-template-columns:1fr}}
 </style>
 </head>
 <body><main class="page">
 <button class="gallery-btn" onclick="openGallery()">📸 Посмотреть фото</button>
+<a class="back-link" href="../../index.html">← Все рецепты</a>
 <header class="header">
 <div class="kicker">Домашняя выпечка • рождественское печенье</div>
 <h1>Имбирное печенье</h1>

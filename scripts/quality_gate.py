@@ -152,6 +152,10 @@ def check_design(html_path):
     for marker in LEGACY_MARKERS:
         if marker in text:
             fail(f"{relp}: legacy layout detected ({marker}) — use the pileca-lava template")
+    # navigation back to the index: every recipe page links home with .back-link
+    if re.search(r'<a class="back-link" href="\.\./\.\./index\.html">', text) is None:
+        fail(f"{relp}: missing back link to the index "
+             f'(required: <a class="back-link" href="../../index.html">)')
     return text, title
 
 
