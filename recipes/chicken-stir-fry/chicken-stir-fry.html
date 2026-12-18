@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Курица в китайском стиле (Stir-Fry)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:10mm}*{box-sizing:border-box}
+:root{--paper:#fbf8f2;--ink:#292825;--muted:#77736b;--green:#385c4e;--green-soft:#eaf1ec;--red:#b85f45;--red-soft:#f5e8e1;--line:#e2ddd4}
+body{margin:0;background:#e9e3d9;color:var(--ink);font-family:Inter,Arial,sans-serif}
+.page{width:210mm;min-height:297mm;margin:auto;background:var(--paper);padding:14mm 15mm 12mm;position:relative;overflow:hidden}
+.page:before{content:"";position:absolute;right:-48mm;top:-45mm;width:120mm;height:120mm;border:1px solid #e1d8c9;border-radius:50%;pointer-events:none}
+.page:after{content:"";position:absolute;left:-38mm;bottom:-45mm;width:100mm;height:100mm;background:var(--red-soft);border-radius:50%;opacity:.55;pointer-events:none}
+.header{position:relative;z-index:1;border-bottom:1px solid var(--line);padding-bottom:11px}
+.kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:5px}
+h1{font:700 39px/0.95 "Cormorant Garamond",Georgia,serif;color:var(--green);margin:0 0 5px}
+.subtitle{font-size:13px;color:var(--muted)}
+.stats{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.stat{display:flex;align-items:center;gap:7px;background:var(--green-soft);border-radius:999px;padding:7px 11px;font-size:11px;font-weight:600;color:var(--green)}
+.icon{width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid currentColor;border-radius:50%;font-size:9px}
+.layout{position:relative;z-index:1;display:grid;grid-template-columns:.88fr 1.12fr;gap:14px;margin-top:14px}
+.card{background:#fff;border:1px solid #ebe6de;border-radius:15px;padding:15px}
+.card h2{font:700 24px/1 "Cormorant Garamond",Georgia,serif;color:var(--green);margin:0 0 10px}
+.section-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:8px}
+.ingredients{display:grid}.ingredient{display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed #ddd7cd;font-size:12px;line-height:1.35}.ingredient:last-child{border-bottom:0}
+.check{flex:none;width:15px;height:15px;border:1.5px solid #9bafa3;border-radius:4px;margin-top:1px}
+.ingredient strong{font-weight:600}
+.note{margin-top:11px;background:#f6f1e8;border-radius:10px;padding:9px 10px;font-size:10.5px;line-height:1.45;color:#69645c}
+.steps{display:grid;gap:9px}.step{display:grid;grid-template-columns:28px 1fr;gap:9px}
+.num{width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
+.step p{margin:1px 0 0;font-size:11.5px;line-height:1.5}.step b{color:var(--green)}
+.full{position:relative;z-index:1;margin-top:14px}.full h2{margin-bottom:10px}
+.finish{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.finish-card{border-radius:12px;padding:12px;background:var(--red-soft)}.finish-card.green{background:var(--green-soft)}
+.finish-title{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--red);margin-bottom:4px}
+.finish-card.green .finish-title{color:var(--green)}
+.finish-text{font-size:11px;line-height:1.45}
+.footer{position:relative;z-index:1;margin-top:12px;padding-top:9px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;color:#817b72;font-size:9.5px}
+.back-link{display:inline-flex;align-items:center;gap:5px;margin:0 0 10px;font-size:12px;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:#fff}
+.back-link:hover{color:var(--green);border-color:var(--green)}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none}.back-link{display:none !important}}
+@media(max-width:800px){body{background:var(--paper)}.page{width:100%;min-height:auto;padding:25px}.layout{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main class="page">
+<button class="gallery-btn" onclick="openGallery()">📸 Посмотреть фото</button>
+<a class="back-link" href="../../index.html">← Все рецепты</a>
+<header class="header">
+<div class="kicker">Домашняя кухня • китайский стир-фрай</div>
+<h1>Курица в китайском стиле</h1>
+<div class="subtitle">Сочное мясо, хрустящие овощи и густой глянцевый соус «Глубокий глянец» (увеличенный объём)</div>
+<div class="stats">
+<div class="stat"><span class="icon">●</span> 500–600 г курицы</div>
+<div class="stat"><span class="icon">≈</span> 3–4 порции</div>
+<div class="stat"><span class="icon">🥣</span> соус: 7 компонентов</div>
+<div class="stat"><span class="icon">🔥</span> сильный огонь • ~12 мин</div>
+</div></header>
+
+<section class="layout">
+<aside class="card">
+<div class="section-label">Что понадобится</div><h2>Ингредиенты</h2>
+<div class="ingredients">
+<div class="ingredient"><span class="check"></span><div><strong>Куриное филе — 500–600 г</strong><br>небольшими кусочками</div></div>
+<div class="ingredient"><span class="check"></span><div><strong>Болгарский перец — 1 шт.</strong><br>крупной соломкой</div></div>
+<div class="ingredient"><span class="check"></span><div><strong>Морковь — 1 шт.</strong><br>тонкой соломкой</div></div>
+<div class="ingredient"><span class="check"></span><div><strong>Лук репчатый — 1 шт.</strong><br>перьями или полукольцами</div></div>
+<div class="ingredient"><span class="check"></span><div><strong>Капуста — 150 г</strong><br>тонко нашинковать</div></div>
+<div class="ingredient"><span class="check"></span><div><strong>Орехи (кешью или арахис) — горсть</strong></div></div>
+<div class="ingredient"><span class="check"></span><div><strong>Мука — 1 ст. л.</strong><br>для лёгкой панировки мяса</div></div>
+</div>
+<div class="note"><strong>Соус «Глубокий глянец» (в граммах).</strong> Вода — 180 г; соевый соус светлый — 60 г; соевый соус тёмный — 7–10 г (для цвета); сладкий чили — 50 г; кленовый сироп — 20 г; терияки BBQ — 25 г; мука — 12–15 г (загуститель). <strong>Совет:</strong> сначала всыпьте муку в небольшую порцию жидкости и растрите комочки вилкой до пасты, потом соедините с остальным объёмом. Перед выливанием на сковороду соус перемешайте — мука оседает на дно.</div>
+</aside>
+
+<section class="card">
+<div class="section-label">Сковорода и соус</div><h2>Приготовление</h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><p><b>Подготовка мяса.</b> Нарезанную курицу слегка присыпьте мукой (1 ст. л.) и перемешайте. Это создаст защитный слой, который удержит сок внутри.</p></div>
+<div class="step"><div class="num">2</div><p><b>Обжарка курицы.</b> Раскалите сковороду с маслом. Обжарьте курицу на сильном огне до золотистой корочки — около 5 минут. Снимите мясо на тарелку.</p></div>
+<div class="step"><div class="num">3</div><p><b>Овощи.</b> В ту же сковороду добавьте немного масла. Сначала закиньте морковь и лук (жарьте 2 минуты), затем перец и капусту (ещё 2 минуты). Овощи должны стать яркими, но остаться упругими (al dente).</p></div>
+<div class="step"><div class="num">4</div><p><b>Орехи.</b> Добавьте орехи к овощам и прогрейте 30–60 секунд для раскрытия аромата.</p></div>
+<div class="step"><div class="num">5</div><p><b>Сборка.</b> Верните курицу в сковороду к овощам.</p></div>
+<div class="step"><div class="num">6</div><p><b>Добавление соуса.</b> Ещё раз взболтайте заготовку соуса и влейте в центр сковороды.</p></div>
+<div class="step"><div class="num">7</div><p><b>Финал.</b> Постоянно помешивайте. Как только соус закипит, он начнёт густеть и станет глянцевым. Держите на огне ещё 1 минуту, чтобы мука проварилась и ушёл сырой привкус.</p></div>
+</div></section></section>
+
+<footer class="footer"><span>КУРИЦА В КИТАЙСКОМ СТИЛЕ</span><span>Идеально с белым рисом или лапшой удон; перед подачей — кунжут или зелёный лук.</span></footer>
+<!-- GALLERY_START -->
+<style>
+  .gallery-btn{ margin: 10px 0; padding: 8px 14px; border:1px solid var(--green); border-radius:20px; background: var(--green-soft); cursor:pointer; font-size:13px; color:var(--green); }
+  .gallery-modal{ position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.8); z-index:9999; display:none; align-items:center; justify-content:center; }
+  .gallery-close{ position: absolute; top:15px; right:25px; font-size:45px; color:#fff; cursor:pointer; }
+  .gallery-slides{ text-align:center; }
+  .gallery-modal img{ max-width:90%; max-height:80vh; margin:auto; }
+  .gallery-prev,.gallery-next{ position:absolute; top:50%; transform:translateY(-50%); background:transparent; border:none; color:#fff; font-size:40px; cursor:pointer; }
+  .gallery-prev{ left:10px; }
+  .gallery-next{ right:10px; }
+  @media print { .gallery-modal, .gallery-btn { display: none !important; } }
+</style>
+<div id="gallery-modal" class="gallery-modal" style="display:none">
+  <span class="gallery-close" onclick="closeGallery()">&times;</span>
+  <div class="gallery-slides">
+    <img class="gallery-slide" src="photos/photo-1.png" alt="Фото" style="display:none">
+  </div>
+  <button class="gallery-prev" onclick="changeSlide(-1)">&#10094;</button>
+  <button class="gallery-next" onclick="changeSlide(1)">&#10095;</button>
+</div>
+<script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll(".gallery-slide");
+  function openGallery(){ document.getElementById("gallery-modal").style.display = "flex"; showSlide(currentSlide); }
+  function closeGallery(){ document.getElementById("gallery-modal").style.display = "none"; }
+  function showSlide(n){ if(!slides.length) return; if(n >= slides.length) n = 0; if(n < 0) n = slides.length-1; currentSlide = n; slides.forEach(s => s.style.display = "none"); slides[n].style.display = "block"; }
+  function changeSlide(n){ showSlide(currentSlide + n); }
+</script>
+<!-- GALLERY_END -->
+</main></body></html>
